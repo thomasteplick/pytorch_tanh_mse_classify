@@ -54,7 +54,7 @@ options:
 <h4>Class Property Distribution, Uniform, 10 properties, 4 classes</h4>
 <img width="636" height="551" alt="image" src="https://github.com/user-attachments/assets/335716ae-a613-44a4-bb15-848daabf15e5" />
 <pre>
-C:\Users\Thoma\eclipse-workspace\PyTorchTanhMSE\classify>linear_tanh_mse.py 1000 1 .001 .5 3 15
+C:\Users\Thoma\eclipse-workspace\PyTorchTanhMSE\classify>linear_tanh_mse.py 100 1 .001 .5 3 15
 Using cpu device
 Model: NeuralNetwork(
   (linear_tanh_stack): Sequential(
@@ -68,54 +68,36 @@ Model: NeuralNetwork(
   )
 )
 Display the class distributions
-Begin training the model: 2026-11-24 15:00:08.403817
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
+Begin training the model: 2026-12-01 10:46:34.813209
 **************************************************
 **************************************************
 
-Done training: 2026-11-24 15:08:22.755828
-Elapsed time: 0:08:14.352011
+Done training: 2026-12-01 10:46:38.118655
+Elapsed time: 0:00:03.305446
 Display the Mean Square Error Loss
 Saved PyTorch Model State to data\linearTanhMSE.pth
-Begin testing the model: 2026-11-24 15:12:15.269118
+Begin testing the model: 2026-12-01 10:48:11.186202
 
-Done testing.  2026-11-24 15:12:15.372490
-Elapsed time: 0:00:00.103372 Test Results:
+Done testing.  2026-12-01 10:48:11.234118
+Elapsed time: 0:00:00.047916 Test Results:
 |--------|--------|--------|--------|
 |Class   |Count   |Correct |%Correct|
 |--------|--------|--------|--------|
-|1       |246     |246     |100     |
+|1       |25      |25      |100     |
 |--------|--------|--------|--------|
-|2       |227     |227     |100     |
+|2       |28      |28      |100     |
 |--------|--------|--------|--------|
-|3       |266     |266     |100     |
+|3       |19      |19      |100     |
 |--------|--------|--------|--------|
-|4       |261     |261     |100     |
+|4       |28      |28      |100     |
 |--------|--------|--------|--------|
-|Totals  |1000    |1000    |100     |
+|Totals  |100     |100     |100     |
 |--------|--------|--------|--------|
 </pre>
-<h4>Learning Curve, 1000 batches, batch size = 1, learning rate = .001, momentum = 0.5, 3 hidden layers, 15 features per layer</h4>
-<img width="638" height="546" alt="image" src="https://github.com/user-attachments/assets/23b10cb8-4e5b-4a4a-b82d-cea007ef3203" />
+<h4>Learning Curve, 100 batches, batch size = 1, learning rate = .001, momentum = 0.5, 3 hidden layers, 15 features per layer</h4>
+<img width="637" height="553" alt="image" src="https://github.com/user-attachments/assets/f1fcb149-e5d0-4fe6-a042-e24362808a51" />
 <pre>
-C:\Users\Thoma\eclipse-workspace\PyTorchTanhMSE\classify>linear_tanh_mse.py 1000 1 .001 .5 2 20
+C:\Users\Thoma\eclipse-workspace\PyTorchTanhMSE\classify>linear_tanh_mse.py 100 1 .001 .5 2 20
 Using cpu device
 Model: NeuralNetwork(
   (linear_tanh_stack): Sequential(
@@ -127,52 +109,35 @@ Model: NeuralNetwork(
   )
 )
 Display the class distributions
-Begin training the model: 2026-11-24 15:14:23.686550
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
-**************************************************
+Begin training the model: 2026-12-01 10:41:08.504849
 **************************************************
 **************************************************
 
-Done training: 2026-11-24 15:30:35.649483
-Elapsed time: 0:16:11.962933
+Done training: 2026-12-01 10:41:11.652066
+Elapsed time: 0:00:03.147217
 Display the Mean Square Error Loss
 Saved PyTorch Model State to data\linearTanhMSE.pth
-Begin testing the model: 2026-11-24 15:32:48.107852
+Begin testing the model: 2026-12-01 10:45:20.399107
 
-Done testing.  2026-11-24 15:32:48.371864
-Elapsed time: 0:00:00.264012 Test Results:
+Done testing.  2026-12-01 10:45:20.409059
+Elapsed time: 0:00:00.009952 Test Results:
 |--------|--------|--------|--------|
 |Class   |Count   |Correct |%Correct|
 |--------|--------|--------|--------|
-|1       |244     |244     |100     |
+|1       |27      |27      |100     |
 |--------|--------|--------|--------|
-|2       |234     |234     |100     |
+|2       |22      |22      |100     |
 |--------|--------|--------|--------|
-|3       |285     |285     |100     |
+|3       |29      |29      |100     |
 |--------|--------|--------|--------|
-|4       |237     |237     |100     |
+|4       |22      |22      |100     |
 |--------|--------|--------|--------|
-|Totals  |1000    |1000    |100     |
+|Totals  |100     |100     |100     |
 |--------|--------|--------|--------|
 </pre>
-<h4>Learning Curve, 1000 batches, batch size = 1, learning rate = .001, momentum = 0.5, 2 hidden layers, 20 features per layer</h4>
-<img width="635" height="549" alt="image" src="https://github.com/user-attachments/assets/db18aab0-aebb-4f00-b7ea-ac74e69c84b5" />
+<h4>Learning Curve, 100 batches, batch size = 1, learning rate = .001, momentum = 0.5, 2 hidden layers, 20 features per layer</h4>
+<img width="635" height="551" alt="image" src="https://github.com/user-attachments/assets/d42227f0-73c2-40d8-8ed9-d7b9f735f7e6" />
+
 
 
 
