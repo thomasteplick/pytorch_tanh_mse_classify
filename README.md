@@ -29,7 +29,7 @@ increase the %correct up to a certain value and then it levels off with no furth
 <p>
 This program uses PyTorch (without a GPU), Python 3.13, Matplotlib, and Numpy.
 </p>
-
+<img width="307" height="281" alt="LinearReLUCrossEntropy1" src="https://github.com/user-attachments/assets/abb71ef3-ae02-4e2d-a34b-56e1d9810541" />
 <pre>
 C:\Users\Thoma\eclipse-workspace\PyTorchTanhMSE\classify>linear_tanh_mse.py -h
 usage: linear_tanh_mse [-h] {100,200,500,1000,2000,5000,10000} {1,2,10,16,32,64} {0.001,0.002,0.01,0.02} {0.5,0.6,0.7,0.8,0.9} {1,2,3} {10,15,20}
