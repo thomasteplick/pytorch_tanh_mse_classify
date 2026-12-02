@@ -31,7 +31,7 @@ This program uses PyTorch (without a GPU), Python 3.13, Matplotlib, and Numpy.
 </p>
 <img width="307" height="281" alt="LinearReLUCrossEntropy1" src="https://github.com/user-attachments/assets/abb71ef3-ae02-4e2d-a34b-56e1d9810541" />
 <br />
-<img width="458" height="128" alt="image" src="https://github.com/user-attachments/assets/2b02bd0a-52e9-4a15-81b2-c6b75e85ec6a" />
+<img width="537" height="225" alt="forwardPropagationEquations" src="https://github.com/user-attachments/assets/2b7e3dc5-6641-4b76-93cd-af3c90a58163" />
 <pre>
 C:\Users\Thoma\eclipse-workspace\PyTorchTanhMSE\classify>linear_tanh_mse.py -h
 usage: linear_tanh_mse [-h] {100,200,500,1000,2000,5000,10000} {1,2,10,16,32,64} {0.001,0.002,0.01,0.02} {0.5,0.6,0.7,0.8,0.9} {1,2,3} {10,15,20}
